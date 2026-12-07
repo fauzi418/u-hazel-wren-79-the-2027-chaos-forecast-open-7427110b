@@ -9,10 +9,7 @@ cover the resulting overdraft fee.
 import os
 from pathlib import Path
 
-FORECAST = (
-    "In 2027 my $1,842 paycheck lands at 9:00, rent takes $1,900 "
-    "at 9:04, and by 9:07 the bank offers a loan for the overdraft fee."
-)
+FORECAST = '2027: rent is $1,900, my paycheck $1,842, and the bank just offered a loan for the $35 overdraft fee.'
 
 
 def main() -> None:
